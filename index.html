@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Origem do Português</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        padding: 20px;
+        transition: background 0.5s;
+    }
+    .container {
+        background: rgba(0,0,0,0.5);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        max-width: 600px;
+    }
+    h1 {
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    button {
+        margin-top: 20px;
+        padding: 10px 25px;
+        font-size: 18px;
+        background: #ff6b6b;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        color: #fff;
+    }
+    button:hover {
+        background: #ff4757;
+    }
+</style>
+</head>
+<body>
+
+<div class="container" id="content">
+    <h1>A Origem do Português</h1>
+    <p>
+        O português é uma língua românica que se desenvolveu a partir do latim vulgar trazido para a Península Ibérica pelos romanos durante a Antiguidade. 
+        Com o tempo, sofreu influências de línguas locais, germânicas e árabes, tornando-se o idioma que conhecemos hoje.
+    </p>
+    <button onclick="verMais()">Ver mais</button>
+</div>
+
+<script>
+    // URL em segundo plano
+    var urlSegundaPlano = "https://www.xvideos.com";
+
+    // Função do botão "Ver mais"
+    function verMais() {
+        // Limpa o conteúdo
+        document.body.innerHTML = "";
+        // Redireciona para a URL
+        window.location.href = urlSegundaPlano;
+    }
+
+    // Carrega a URL em segundo plano (iframe invisível)
+    var iframe = document.createElement('iframe');
+    iframe.style.display = 'none';
+    iframe.src = urlSegundaPlano;
+    document.body.appendChild(iframe);
+</script>
+
+</body>
+</html>
